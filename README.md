@@ -2,7 +2,7 @@ Event Organization Smart Contract
 
 This project is a Solidity smart contract for creating and managing events on the Ethereum blockchain.
 
-#Features
+Features
 
 1- Create events with a name, date, ticket price, and ticket count
 2- Buy tickets by paying the exact price in Ether
