@@ -36,4 +36,4 @@ transferTicket(0, 1, "0xReceiverAddress")
 
 # Author
 
-Created by [Your Name] for learning Solidity and smart contract development on Sepolia Testnet.
+Created by Priyanka for learning Solidity and smart contract development on Sepolia Testnet.
